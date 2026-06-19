@@ -1,0 +1,16 @@
+# Dependencies — never committed
+node_modules/
+
+# Local env / editor noise
+.env
+.env.local
+*.log
+.DS_Store
+
+# Test/coverage artifacts
+coverage/
+.vitest/
+
+# NOTE: dist/ is intentionally NOT ignored.
+# npx -y github:quintegro/glasz-mcp git-installs do not run build scripts,
+# so the compiled dist/ must be committed to the default branch (tech.md §6.5).
